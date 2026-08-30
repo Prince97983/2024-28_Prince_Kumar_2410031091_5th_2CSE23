@@ -88,7 +88,6 @@ This repository contains:
 - Internship Report
 - Internship Presentation (PPT)
 - Internship Completion Certificate
-- Other relevant internship documents
 
 ## Conclusion
 
